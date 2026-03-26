@@ -250,9 +250,6 @@
   "globalPeerDependencyRules": {
     // "ignoreMissing": ["@eslint/*"],
     // "allowAny": ["@babel/*"]
-    "allowedVersions": {
-      "webpack": "*"
-    }
   },
 
   /**
